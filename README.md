@@ -5,7 +5,7 @@ kept in the browser's localStorage.
 
 ```sh
 yarn          # install
-yarn dev      # http://localhost:5173
+yarn dev      # http://localhost:3030
 yarn build    # -> dist/
 yarn lint
 ```
